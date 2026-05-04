@@ -86,6 +86,5 @@ if ! command -v barista 1>/dev/null; then
 
   { # Without args, `init` commands print installation help
     "${BARISTA_ROOT}/bin/barista" init || true
-    "${BARISTA_ROOT}/bin/barista" virtualenv-init || true
   } >&2
 fi
