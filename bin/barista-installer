@@ -84,7 +84,7 @@ if ! command -v barista 1>/dev/null; then
     echo
   } >&2
 
-  { # Without args, `init` commands print installation help
-    "${BARISTA_ROOT}/bin/barista" init || true
+  { # Without args, `setup` commands print installation help
+    "${BARISTA_ROOT}/bin/barista" setup || true
   } >&2
 fi
