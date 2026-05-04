@@ -72,7 +72,7 @@ else
   GITHUB="https://github.com/"
 fi
 
-checkout "${GITHUB}barista-jvm/barista.git"            "${BARISTA_ROOT}"                           "${BARISTA_GIT_TAG:-master}"
+checkout "${GITHUB}barista-jvm/barista.git"            "${BARISTA_ROOT}"                           "${BARISTA_GIT_TAG:-main}"
 #checkout "${GITHUB}barista-jvm/barista-doctor.git"     "${BARISTA_ROOT}/plugins/barista-doctor"      "master"
 #checkout "${GITHUB}barista-jvm/barista-update.git"     "${BARISTA_ROOT}/plugins/barista-update"      "master"
 #checkout "${GITHUB}barista-jvm/barista-virtualenv.git" "${BARISTA_ROOT}/plugins/barista-virtualenv"  "master"
